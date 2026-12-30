@@ -1,16 +1,58 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# TaskFlow - Task Management Application
 
-Currently, two official plugins are available:
+TaskFlow is a task management application that helps users organize, manage, and track their daily tasks.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Add new tasks
+- Edit existing tasks
+- Delete tasks
+- Set task deadlines
+- Update task status
+- Search tasks
+- Filter tasks
+- View total, pending, and completed tasks
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+### Frontend
+- React.js
+- CSS
+- Axios
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Backend
+- Python
+- Django
+- Django REST Framework
+- SQLite
+
+## Project Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Girish-kumar123/TaskFlow.git
+```
+
+### 2. Frontend Setup
+
+```bash
+npm install
+npm run dev
+```
+
+### 3. Backend Setup
+
+```bash
+cd backend
+python -m venv venv
+venv\Scripts\activate
+pip install django djangorestframework django-cors-headers
+python manage.py migrate
+python manage.py runserver
+```
+
+## Developer
+
+Girish Kumar

@@ -56,3 +56,17 @@ python manage.py runserver
 ## Developer
 
 Girish Kumar
+
+## Screenshots
+
+### Screenshot 1
+![TaskFlow Screenshot 1](screenshots/1.png)
+
+### Screenshot 2
+![TaskFlow Screenshot 2](screenshots/2.png)
+
+### Screenshot 3
+![TaskFlow Screenshot 3](screenshots/3.png)
+
+### Screenshot 4
+![TaskFlow Screenshot 4](screenshots/4.png)

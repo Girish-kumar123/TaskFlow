@@ -59,14 +59,14 @@ Girish Kumar
 
 ## Screenshots
 
-### Screenshot 1
-![TaskFlow Screenshot 1](screenshots/1.png)
+### TaskFlow - Home Page
+![Home Page](screenshots/1.png)
 
-### Screenshot 2
-![TaskFlow Screenshot 2](screenshots/2.png)
+### Taskflow - Task Management
+![Task Management](screenshots/2.png)
 
-### Screenshot 3
-![TaskFlow Screenshot 3](screenshots/3.png)
+### TaskFlow - Task Editing
+![Task Editing](screenshots/3.png)
 
-### Screenshot 4
-![TaskFlow Screenshot 4](screenshots/4.png)
+### TaskFlow - Task status
+![Task Status](screenshots/4.png)
